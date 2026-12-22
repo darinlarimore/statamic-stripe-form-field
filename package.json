@@ -5,7 +5,7 @@
 		"build": "vite build"
 	},
 	"devDependencies": {
-		"@statamic/cms": "file:../../../../Users/darin/webdev/daring-designs/vendor/statamic/cms/packages/cms",
+		"@statamic/cms": "file:../daring-designs/vendor/statamic/cms/packages/cms",
 		"@vitejs/plugin-vue": "^6.0.6",
 		"autoprefixer": "^10.4.14",
 		"laravel-vite-plugin": "^2.0.1",
